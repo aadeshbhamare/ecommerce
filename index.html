@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lexeo | Premium Electronics & Modern Lifestyle</title>
+    <meta name="description"
+        content="Discover premium electronics, audio, wearables, and lifestyle fashion at Lexeo. Experience true innovation today.">
+    <meta name="keywords" content="electronics, headphones, smartwatches, cameras, premium tech, Lexeo, e-commerce">
+    <meta name="author" content="Lexeo Inc.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Application Stylesheet -->
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+    <!-- Top Announcement Bar -->
+    <div class="top-bar" id="top-bar">
+        <div class="container top-bar-content">
+            <span>✨ <strong>Limited Time Offer:</strong> Use promo code <code class="code-pill" id="copy-code-btn" title="Click to copy">LEXEO20</code> for 20% off all orders!</span>
+            <div class="top-bar-links">
+                <a href="#bmc" id="nav-bmc-link"><i class="fas fa-project-diagram"></i> Lab 6 BMC</a>
+                <a href="#orders" id="nav-orders-link"><i class="fas fa-box"></i> Order Tracking</a>
+                <a href="#contact"><i class="fas fa-headset"></i> Support</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation Header -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo" id="logo-btn">
+                <span class="logo-text">Lexeo</span><span class="dot">.</span>
+            </a>
+
+            <nav class="nav-links" id="nav-links">
+                <a href="#home" class="nav-item active">Home</a>
+                <a href="#categories" class="nav-item">Categories</a>
+                <a href="#products" class="nav-item">Shop Catalog</a>
+                <a href="#orders" class="nav-item" id="nav-orders-tab">Orders</a>
+                <a href="#bmc" class="nav-item" id="nav-bmc-tab">BMC Model</a>
+                <a href="#contact" class="nav-item">Contact</a>
+            </nav>
+
+            <div class="search-bar-container">
+                <input type="text" id="search-input" placeholder="Search headphones, watches, fashion..." autocomplete="off">
+                <button id="search-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+                <button id="clear-search-btn" class="clear-search-btn" style="display: none;" aria-label="Clear"><i class="fas fa-times"></i></button>
+            </div>
+
+            <div class="nav-actions">
+                <div class="user-profile-menu" id="user-menu-container">
+                    <button class="user-btn" id="user-btn" aria-label="User Account">
+                        <i class="fas fa-user-circle"></i>
+                        <span class="user-name" id="user-greeting">Hi, Guest</span>
+                    </button>
+                    <div class="user-dropdown" id="user-dropdown">
+                        <div class="user-dropdown-header">
+                            <strong id="dropdown-username">Guest User</strong>
+                            <small id="dropdown-email">Not signed in</small>
+                        </div>
+                        <hr>
+                        <a href="#orders" id="dropdown-orders-btn"><i class="fas fa-receipt"></i> My Orders</a>
+                        <a href="#" id="dropdown-auth-btn"><i class="fas fa-sign-in-alt"></i> Sign In / Register</a>
+                        <a href="#" id="dropdown-logout-btn" style="display: none; color: #dc2626;"><i class="fas fa-sign-out-alt"></i> Logout</a>
+                    </div>
+                </div>
+
+                <a href="#" class="cart-icon" id="cart-btn" aria-label="View Shopping Cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="badge" id="cart-badge">0</span>
+                </a>
+
+                <button class="hamburger" id="hamburger-btn" aria-label="Toggle Navigation">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content Container -->
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text">
+                    <span class="subtitle"><i class="fas fa-sparkles"></i> New Collection 2026</span>
+                    <h1>Experience <br>True <span class="highlight">Innovation</span></h1>
+                    <p>Discover our curated collection of luxury audio, smart wearables, studio cameras, and bespoke fashion crafted for modern tech enthusiasts.</p>
+                    <div class="cta-group">
+                        <a href="#products" class="btn btn-primary"><i class="fas fa-shopping-cart"></i> Shop Catalog</a>
+                        <a href="#categories" class="btn btn-outline">Explore Categories</a>
+                        <button class="btn btn-secondary" id="hero-bmc-btn"><i class="fas fa-chart-pie"></i> View Business Model</button>
+                    </div>
+                    <div class="trust-badges">
+                        <div class="trust-item"><i class="fas fa-shipping-fast"></i> Free Express Shipping</div>
+                        <div class="trust-item"><i class="fas fa-shield-alt"></i> 2-Year Full Warranty</div>
+                        <div class="trust-item"><i class="fas fa-undo"></i> 30-Day Free Returns</div>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="visual-circle"></div>
+                    <div class="glass-card" id="floating-glass-card">
+                        <div class="card-icon"><i class="fas fa-headphones-alt"></i></div>
+                        <div class="card-info">
+                            <h4>Zenith Pro ANC</h4>
+                            <p>Spatial 360° Sound</p>
+                            <div class="card-price">₹299.00 <span class="card-tag">Best Seller</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Categories Section -->
+        <section id="categories" class="categories section-padding reveal">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="tagline">Explore Collections</span>
+                        <h2>Browse by Category</h2>
+                    </div>
+                    <button class="btn-text" id="view-all-cats-btn">Show All Products <i class="fas fa-arrow-right"></i></button>
+                </div>
+                <div class="category-grid">
+                    <div class="category-card" data-category="audio">
+                        <div class="cat-icon-wrapper"><i class="fas fa-headphones"></i></div>
+                        <div class="cat-content">
+                            <h3>Audio</h3>
+                            <p>Headphones & Hi-Fi Speakers</p>
+                            <span class="cat-link">Browse Audio &rarr;</span>
+                        </div>
+                        <div class="cat-bg-overlay audio-bg"></div>
+                    </div>
+                    <div class="category-card" data-category="wearables">
+                        <div class="cat-icon-wrapper"><i class="fas fa-clock"></i></div>
+                        <div class="cat-content">
+                            <h3>Wearables</h3>
+                            <p>Smartwatches & Fitness Trackers</p>
+                            <span class="cat-link">Browse Wearables &rarr;</span>
+                        </div>
+                        <div class="cat-bg-overlay wearables-bg"></div>
+                    </div>
+                    <div class="category-card" data-category="cameras">
+                        <div class="cat-icon-wrapper"><i class="fas fa-camera"></i></div>
+                        <div class="cat-content">
+                            <h3>Photography</h3>
+                            <p>4K Cameras & Optical Lenses</p>
+                            <span class="cat-link">Browse Cameras &rarr;</span>
+                        </div>
+                        <div class="cat-bg-overlay cameras-bg"></div>
+                    </div>
+                    <div class="category-card" data-category="footwear">
+                        <div class="cat-icon-wrapper"><i class="fas fa-shoe-prints"></i></div>
+                        <div class="cat-content">
+                            <h3>Footwear</h3>
+                            <p>Urban Sneakers & Oxford Classics</p>
+                            <span class="cat-link">Browse Footwear &rarr;</span>
+                        </div>
+                        <div class="cat-bg-overlay footwear-bg"></div>
+                    </div>
+                    <div class="category-card" data-category="menswear">
+                        <div class="cat-icon-wrapper"><i class="fas fa-tshirt"></i></div>
+                        <div class="cat-content">
+                            <h3>Men's Wear</h3>
+                            <p>Tailored Blazers & Designer Shirts</p>
+                            <span class="cat-link">Browse Men's &rarr;</span>
+                        </div>
+                        <div class="cat-bg-overlay menswear-bg"></div>
+                    </div>
+                    <div class="category-card" data-category="ladieswear">
+                        <div class="cat-icon-wrapper"><i class="fas fa-female"></i></div>
+                        <div class="cat-content">
+                            <h3>Ladies' Wear</h3>
+                            <p>Evening Silk Dresses & Handbags</p>
+                            <span class="cat-link">Browse Ladies &rarr;</span>
+                        </div>
+                        <div class="cat-bg-overlay ladieswear-bg"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Products Section -->
+        <section id="products" class="products section-padding reveal">
+            <div class="container">
+                <div class="section-header center-header">
+                    <span class="tagline">Curated For You</span>
+                    <h2>Featured Products</h2>
+                    <p class="section-subtext">Engineered for supreme comfort, durability, and timeless aesthetic appeal.</p>
+                </div>
+
+                <!-- Product Filters and Sorting Bar -->
+                <div class="catalog-toolbar">
+                    <div class="filter-pills" id="category-pills">
+                        <button class="pill active" data-filter="all">All Items</button>
+                        <button class="pill" data-filter="audio"><i class="fas fa-headphones"></i> Audio</button>
+                        <button class="pill" data-filter="wearables"><i class="fas fa-clock"></i> Wearables</button>
+                        <button class="pill" data-filter="cameras"><i class="fas fa-camera"></i> Cameras</button>
+                        <button class="pill" data-filter="footwear"><i class="fas fa-shoe-prints"></i> Footwear</button>
+                        <button class="pill" data-filter="menswear"><i class="fas fa-user-tie"></i> Men's</button>
+                        <button class="pill" data-filter="ladieswear"><i class="fas fa-vest"></i> Ladies</button>
+                    </div>
+
+                    <div class="sort-control">
+                        <label for="sort-select"><i class="fas fa-sort-amount-down"></i> Sort:</label>
+                        <select id="sort-select">
+                            <option value="featured">Featured / Default</option>
+                            <option value="price-asc">Price: Low to High</option>
+                            <option value="price-desc">Price: High to Low</option>
+                            <option value="rating">Highest Rated</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Active Filter Tags Display -->
+                <div class="active-filter-indicator" id="active-filter-indicator" style="display: none;">
+                    <span>Filtering by: <strong id="filter-label">All</strong></span>
+                    <button id="reset-filter-btn"><i class="fas fa-times-circle"></i> Clear filter</button>
+                </div>
+
+                <!-- Product Grid -->
+                <div class="product-grid" id="product-grid">
+                    <!-- Dynamic rendering by script.js -->
+                    <div class="loading-spinner">
+                        <i class="fas fa-circle-notch fa-spin"></i>
+                        <p>Loading premium collection...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Business Model Canvas (Lab 6) Section -->
+        <section id="bmc" class="bmc-section section-padding reveal">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="tagline">Academic & Business Project</span>
+                        <h2>Lab 6: Business Model Canvas</h2>
+                    </div>
+                    <button class="btn btn-outline" id="toggle-bmc-view-btn"><i class="fas fa-expand-arrows-alt"></i> Full Screen Modal</button>
+                </div>
+
+                <div class="bmc-interactive-card">
+                    <div class="bmc-tabs">
+                        <button class="bmc-tab active" data-tab="visual"><i class="fas fa-image"></i> Canvas Visual Diagram</button>
+                        <button class="bmc-tab" data-tab="interactive"><i class="fas fa-th-large"></i> 9-Block Strategic Breakdown</button>
+                    </div>
+
+                    <div class="bmc-tab-content active" id="bmc-visual-panel">
+                        <div class="bmc-img-wrapper">
+                            <img src="/lab_6_bmc/bmc_visual.png" alt="Lexeo Business Model Canvas Visual" class="bmc-img" onerror="this.onerror=null; this.src='https://images.unsplash.com/photo-1507679799987-c73779587ccf?w=1200&auto=format&fit=crop&q=80';">
+                        </div>
+                    </div>
+
+                    <div class="bmc-tab-content" id="bmc-interactive-panel">
+                        <div class="bmc-grid-layout">
+                            <div class="bmc-block kp">
+                                <h4><i class="fas fa-handshake"></i> Key Partners</h4>
+                                <ul>
+                                    <li>Tech OEM Manufacturers & Audio Labs</li>
+                                    <li>Payment Gateways (PayPal, UPI, Stripe)</li>
+                                    <li>Global Logistics & 3PL Express Couriers</li>
+                                    <li>Authorized Refurbishment Engineers</li>
+                                </ul>
+                            </div>
+                            <div class="bmc-block ka">
+                                <h4><i class="fas fa-cogs"></i> Key Activities</h4>
+                                <ul>
+                                    <li>Hardware Testing & Quality Curation</li>
+                                    <li>Secure E-Commerce Platform Ops</li>
+                                    <li>Digital Brand & Influencer Marketing</li>
+                                    <li>End-to-End Customer Support</li>
+                                </ul>
+                            </div>
+                            <div class="bmc-block kr">
+                                <h4><i class="fas fa-database"></i> Key Resources</h4>
+                                <ul>
+                                    <li>Node.js / Express Cloud Infrastructure</li>
+                                    <li>Lexeo Brand Identity & IP</li>
+                                    <li>Curated Vendor Supply Network</li>
+                                    <li>Analytics & Order Fulfillment CRM</li>
+                                </ul>
+                            </div>
+                            <div class="bmc-block vp">
+                                <h4><i class="fas fa-gem"></i> Value Propositions</h4>
+                                <ul>
+                                    <li>Curated Studio-Grade Tech & Fashion</li>
+                                    <li>Seamless Checkout & Fast Dispatch</li>
+                                    <li>2-Year Comprehensive Hardware Warranty</li>
+                                    <li>Transparent Pricing with No Hidden Fees</li>
+                                </ul>
+                            </div>
+                            <div class="bmc-block cr">
+                                <h4><i class="fas fa-heart"></i> Customer Relations</h4>
+                                <ul>
+                                    <li>VIP Inner Circle Membership</li>
+                                    <li>24/7 Live Concierge & Email Support</li>
+                                    <li>Hassle-Free 30-Day Return Guarantee</li>
+                                    <li>Automated Order Tracking Updates</li>
+                                </ul>
+                            </div>
+                            <div class="bmc-block ch">
+                                <h4><i class="fas fa-bullhorn"></i> Channels</h4>
+                                <ul>
+                                    <li>Official Lexeo Web Storefront</li>
+                                    <li>Social Commerce (Instagram, YouTube)</li>
+                                    <li>Tech Reviewer Partnerships</li>
+                                    <li>Targeted Email Newsletters</li>
+                                </ul>
+                            </div>
+                            <div class="bmc-block cs">
+                                <h4><i class="fas fa-users"></i> Customer Segments</h4>
+                                <ul>
+                                    <li>Tech Enthusiasts & Audiophiles</li>
+                                    <li>Remote Professionals & Creators</li>
+                                    <li>Fitness & Smart Wearable Users</li>
+                                    <li>Quality-Minded Luxury Shoppers</li>
+                                </ul>
+                            </div>
+                            <div class="bmc-block cost">
+                                <h4><i class="fas fa-money-bill-wave"></i> Cost Structure</h4>
+                                <ul>
+                                    <li>Inventory Procurement & Packaging</li>
+                                    <li>Platform Cloud Hosting & DevOps</li>
+                                    <li>Payment Processing & Gateway Fees</li>
+                                    <li>Customer Acquisition & Marketing</li>
+                                </ul>
+                            </div>
+                            <div class="bmc-block rev">
+                                <h4><i class="fas fa-chart-line"></i> Revenue Streams</h4>
+                                <ul>
+                                    <li>Direct Product Sales & Retail Margins</li>
+                                    <li>Extended Care Warranty Packages</li>
+                                    <li>Express Priority Shipping Upgrades</li>
+                                    <li>Exclusive Accessory Bundles</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Order Tracking / Management Section -->
+        <section id="orders" class="orders-section section-padding reveal">
+            <div class="container">
+                <div class="section-header">
+                    <div>
+                        <span class="tagline">Order Management & History</span>
+                        <h2>Recent Store Orders</h2>
+                    </div>
+                    <button class="btn btn-primary" id="refresh-orders-btn"><i class="fas fa-sync-alt"></i> Refresh Orders</button>
+                </div>
+
+                <div class="orders-card">
+                    <p class="orders-hint">All purchases placed in this store are saved securely in <code>orders.json</code>.</p>
+                    <div class="table-responsive">
+                        <table class="orders-table" id="orders-table">
+                            <thead>
+                                <tr>
+                                    <th>Order ID</th>
+                                    <th>Date & Time</th>
+                                    <th>Purchased Items</th>
+                                    <th>Customer</th>
+                                    <th>Total Amount</th>
+                                    <th>Status</th>
+                                    <th>Action</th>
+                                </tr>
+                            </thead>
+                            <tbody id="orders-table-body">
+                                <tr>
+                                    <td colspan="7" class="loading-cell">Loading orders...</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter Section -->
+        <section class="newsletter section-padding reveal">
+            <div class="container newsletter-content">
+                <div class="newsletter-text center-header">
+                    <span class="tagline" style="color: #fff;">Join The Lexeo Community</span>
+                    <h2>Unlock 20% Off Your First Order</h2>
+                    <p>Subscribe to receive exclusive hardware releases, private member discounts, and curated tech guides.</p>
+                </div>
+                <form id="newsletter-form" class="newsletter-form">
+                    <div class="newsletter-input-group">
+                        <input type="email" id="newsletter-email" placeholder="Enter your email address..." required>
+                        <button type="submit" class="btn btn-primary" id="newsletter-submit-btn">
+                            <span>Get Promo Code</span> <i class="fas fa-arrow-right"></i>
+                        </button>
+                    </div>
+                </form>
+                <div id="newsletter-feedback" class="newsletter-feedback" style="display: none;"></div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section-padding reveal">
+            <div class="container">
+                <div class="section-header center-header">
+                    <span class="tagline">Get In Touch</span>
+                    <h2>Contact Our Support Team</h2>
+                    <p>Have questions regarding products, delivery, or custom orders? We're here to assist.</p>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-map-marker-alt"></i></div>
+                            <div class="info-text">
+                                <h4>Headquarters</h4>
+                                <p>123 Tech Avenue, Silicon Valley, CA 94043</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="info-text">
+                                <h4>Email Us</h4>
+                                <p>support@lexeo.com</p>
+                                <small>Response time: &lt; 2 hours</small>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-phone-alt"></i></div>
+                            <div class="info-text">
+                                <h4>Direct Phone Line</h4>
+                                <p>+1 (555) 123-4567</p>
+                                <small>Mon - Sat: 9:00 AM - 8:00 PM EST</small>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-container">
+                        <form id="contact-form" class="contact-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contact-name">Your Full Name</label>
+                                    <input type="text" id="contact-name" name="name" placeholder="Alex Morgan" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-email">Email Address</label>
+                                    <input type="email" id="contact-email" name="email" placeholder="alex@example.com" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-subject">Inquiry Subject</label>
+                                <input type="text" id="contact-subject" name="subject" placeholder="Question about Zenith Headphones or Shipping" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contact-message">Your Message</label>
+                                <textarea id="contact-message" name="message" rows="4" placeholder="How can we help you today?" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary" id="contact-submit-btn">
+                                <i class="fas fa-paper-plane"></i> Send Message
+                            </button>
+                        </form>
+                        <div id="contact-feedback" class="contact-feedback" style="display: none;"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#" class="logo">Lexeo<span class="dot">.</span></a>
+                <p>Curated premium electronics and refined modern essentials. Built with precision, acoustic excellence, and timeless craftsmanship.</p>
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://twitter.com" target="_blank" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="https://linkedin.com" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Store Catalog</h4>
+                <ul>
+                    <li><a href="#products" data-filter="audio">Audio & Headphones</a></li>
+                    <li><a href="#products" data-filter="wearables">Smart Wearables</a></li>
+                    <li><a href="#products" data-filter="cameras">Digital Cameras</a></li>
+                    <li><a href="#products" data-filter="footwear">Designer Footwear</a></li>
+                    <li><a href="#products" data-filter="menswear">Tailored Menswear</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Academic & Support</h4>
+                <ul>
+                    <li><a href="#bmc" id="footer-bmc-link"><i class="fas fa-graduation-cap"></i> Lab 6 Business Model Canvas</a></li>
+                    <li><a href="#orders" id="footer-orders-link"><i class="fas fa-receipt"></i> Order Tracking Dashboard</a></li>
+                    <li><a href="#" id="footer-login-link"><i class="fas fa-lock"></i> Secure Account Portal</a></li>
+                    <li><a href="#contact"><i class="fas fa-envelope-open-text"></i> Customer Care</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Customer Support</h4>
+                <p><i class="fas fa-map-marker-alt"></i> 123 Tech Avenue, Silicon Valley, CA</p>
+                <p><i class="fas fa-phone-alt"></i> +1 (555) 123-4567</p>
+                <p><i class="fas fa-envelope"></i> support@lexeo.com</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa" title="Visa"></i>
+                    <i class="fab fa-cc-mastercard" title="Mastercard"></i>
+                    <i class="fab fa-cc-paypal" title="PayPal"></i>
+                    <i class="fab fa-cc-apple-pay" title="Apple Pay"></i>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <p>&copy; 2026 Lexeo Inc. All rights reserved. E-Commerce & E-Business Model Development.</p>
+        </div>
+    </footer>
+
+    <!-- Slide-Out Shopping Cart Drawer -->
+    <div class="cart-modal-overlay" id="cart-modal">
+        <div class="cart-modal" id="cart-drawer">
+            <div class="cart-header">
+                <div class="cart-title">
+                    <i class="fas fa-shopping-bag"></i>
+                    <h2>Your Cart (<span id="cart-header-count">0</span>)</h2>
+                </div>
+                <button class="close-cart" id="close-cart-btn" aria-label="Close Cart"><i class="fas fa-times"></i></button>
+            </div>
+
+            <div class="cart-items" id="cart-items-container">
+                <!-- Injected by script.js -->
+            </div>
+
+            <div class="cart-footer">
+                <!-- Promo Code Box -->
+                <div class="promo-box">
+                    <input type="text" id="promo-input" placeholder="Promo code (e.g. LEXEO20)">
+                    <button id="apply-promo-btn">Apply</button>
+                </div>
+                <div id="promo-message" class="promo-message" style="display: none;"></div>
+
+                <div class="cart-summary-lines">
+                    <div class="summary-line">
+                        <span>Subtotal:</span>
+                        <span id="cart-subtotal-price">₹0.00</span>
+                    </div>
+                    <div class="summary-line discount-line" id="discount-row" style="display: none;">
+                        <span>Discount (20%):</span>
+                        <span id="cart-discount-price">-₹0.00</span>
+                    </div>
+                    <div class="summary-line">
+                        <span>Estimated Shipping:</span>
+                        <span class="free-badge">FREE</span>
+                    </div>
+                    <div class="summary-line total-line">
+                        <span>Grand Total:</span>
+                        <span id="cart-total-price">₹0.00</span>
+                    </div>
+                </div>
+
+                <div class="cart-actions">
+                    <button class="btn btn-primary btn-block" id="proceed-checkout-btn">
+                        <i class="fas fa-lock"></i> Proceed to Checkout
+                    </button>
+                    <button class="btn btn-outline-danger btn-block" id="clear-cart-btn">
+                        <i class="fas fa-trash-alt"></i> Clear Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Product Quick View / Detail Modal -->
+    <div class="modal-overlay" id="product-detail-modal">
+        <div class="modal-card product-modal-content">
+            <button class="modal-close-btn" id="close-product-modal"><i class="fas fa-times"></i></button>
+            <div class="product-modal-grid" id="product-modal-body">
+                <!-- Injected by script.js -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal-overlay" id="checkout-modal">
+        <div class="modal-card checkout-modal-card">
+            <button class="modal-close-btn" id="close-checkout-modal"><i class="fas fa-times"></i></button>
+            <div class="modal-header">
+                <h2><i class="fas fa-shield-alt"></i> Secure Checkout</h2>
+                <p>Complete your shipping information to finalize your order.</p>
+            </div>
+            <form id="checkout-form" class="checkout-form">
+                <div class="checkout-grid">
+                    <div class="checkout-section">
+                        <h3>1. Shipping Details</h3>
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" id="order-customer-name" required placeholder="Aadesh Bhamare">
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address (for order receipt)</label>
+                            <input type="email" id="order-customer-email" required placeholder="bhamareaadesh3011@gmail.com">
+                        </div>
+                        <div class="form-group">
+                            <label>Delivery Address</label>
+                            <input type="text" id="order-customer-address" required placeholder="Apartment 4B, Silicon Heights, MG Road">
+                        </div>
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label>City</label>
+                                <input type="text" id="order-customer-city" required placeholder="Pune / Mumbai">
+                            </div>
+                            <div class="form-group">
+                                <label>PIN / Postal Code</label>
+                                <input type="text" id="order-customer-zip" required placeholder="411001">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="checkout-section">
+                        <h3>2. Payment Method</h3>
+                        <div class="payment-options">
+                            <label class="payment-option selected">
+                                <input type="radio" name="payment_method" value="Online Card / UPI" checked>
+                                <div class="option-info">
+                                    <strong><i class="fas fa-credit-card"></i> UPI / Debit / Credit Card</strong>
+                                    <small>Instant safe processing (0% transaction fee)</small>
+                                </div>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment_method" value="PayPal Express">
+                                <div class="option-info">
+                                    <strong><i class="fab fa-paypal"></i> PayPal Sandbox</strong>
+                                    <small>Pay safely with your PayPal account</small>
+                                </div>
+                            </label>
+                            <label class="payment-option">
+                                <input type="radio" name="payment_method" value="Cash on Delivery (COD)">
+                                <div class="option-info">
+                                    <strong><i class="fas fa-money-bill-wave"></i> Cash on Delivery</strong>
+                                    <small>Pay in cash upon doorstep delivery</small>
+                                </div>
+                            </label>
+                        </div>
+
+                        <div class="order-summary-box">
+                            <div class="summary-line">
+                                <span>Total to Pay:</span>
+                                <strong id="checkout-final-total">₹0.00</strong>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary btn-block" id="place-order-btn">
+                            <i class="fas fa-check-circle"></i> Confirm & Place Order
+                        </button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Order Success / Receipt Modal -->
+    <div class="modal-overlay" id="order-success-modal">
+        <div class="modal-card success-modal-card">
+            <div class="success-icon-wrap">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h2>Order Placed Successfully!</h2>
+            <p class="success-subtext">Thank you for shopping with Lexeo. Your order confirmation has been generated and recorded in the system.</p>
+
+            <div class="order-receipt-card" id="receipt-details">
+                <!-- Populated dynamically -->
+            </div>
+
+            <div class="modal-actions">
+                <button class="btn btn-primary" id="success-view-orders-btn"><i class="fas fa-list-alt"></i> View All Orders</button>
+                <button class="btn btn-outline" id="success-continue-btn">Continue Shopping</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- User Auth Modal (Login / Register) -->
+    <div class="modal-overlay" id="auth-modal">
+        <div class="modal-card auth-modal-card">
+            <button class="modal-close-btn" id="close-auth-modal"><i class="fas fa-times"></i></button>
+
+            <div class="auth-tabs">
+                <button class="auth-tab active" id="tab-login-btn">Secure Login</button>
+                <button class="auth-tab" id="tab-register-btn">Create Account</button>
+            </div>
+
+            <!-- Login Form -->
+            <form id="login-form" class="auth-form active">
+                <div class="form-group">
+                    <label>Username or Email</label>
+                    <input type="text" id="login-username" required placeholder="e.g. Aadesh">
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="login-password" required placeholder="••••••••">
+                </div>
+                <div class="form-group">
+                    <label>Security Math Question</label>
+                    <div class="captcha-badge" id="login-captcha-label">3 + 5 = ?</div>
+                    <input type="number" id="login-captcha" required placeholder="Enter answer (e.g. 8)">
+                </div>
+                <button type="submit" class="btn btn-primary btn-block" id="login-submit-btn">
+                    <i class="fas fa-sign-in-alt"></i> Sign In
+                </button>
+                <button type="button" class="btn btn-outline btn-block demo-login-btn" id="demo-login-btn">
+                    <i class="fas fa-bolt"></i> One-Click Demo Login
+                </button>
+            </form>
+
+            <!-- Register Form -->
+            <form id="register-form" class="auth-form">
+                <div class="form-group">
+                    <label>Full Username</label>
+                    <input type="text" id="reg-username" required placeholder="e.g. Aadesh">
+                </div>
+                <div class="form-group">
+                    <label>Email Address</label>
+                    <input type="email" id="reg-email" required placeholder="e.g. aadesh@example.com">
+                </div>
+                <div class="form-group">
+                    <label>Password</label>
+                    <input type="password" id="reg-password" required placeholder="At least 6 characters">
+                </div>
+                <div class="form-group">
+                    <label>Security Math Question</label>
+                    <div class="captcha-badge" id="reg-captcha-label">3 + 5 = ?</div>
+                    <input type="number" id="reg-captcha" required placeholder="Enter answer">
+                </div>
+                <button type="submit" class="btn btn-primary btn-block" id="register-submit-btn">
+                    <i class="fas fa-user-plus"></i> Create My Account
+                </button>
+            </form>
+
+            <div id="auth-feedback" class="auth-feedback" style="display: none;"></div>
+        </div>
+    </div>
+
+    <!-- Notification Toast Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Scripts -->
+    <script type="module" src="/script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,6 @@
+{
+  "name": "Lexeo E-Commerce",
+  "description": "Premium Electronics & Wireless Audio E-Commerce Store with interactive product catalog, shopping cart, BMC canvas viewer, and order management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,22 @@
+[
+    {
+        "order_id": "ORD-1773041754",
+        "timestamp": "2026-03-09 08:35:54",
+        "items": [
+            {
+                "name": "Chronos Smart Watch",
+                "price": 199,
+                "quantity": 1,
+                "image_gradient": "linear-gradient(135deg, #cfd9df 0%, #e2ebf0 100%)"
+            },
+            {
+                "name": "Lumina Digital Camera",
+                "price": 850,
+                "quantity": 1,
+                "image_gradient": "linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%)"
+            }
+        ],
+        "total": 1049,
+        "status": "Pending\/Paid"
+    }
+]
